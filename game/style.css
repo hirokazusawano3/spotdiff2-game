@@ -1,0 +1,39 @@
+/* Tsukimatsuri page frame: the canvas hangs centred on a near-black
+   indigo wall, in a thin gilded frame, with one quiet caption beneath. */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0b0e22;
+  min-height: 100vh;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Verdana, Geneva, sans-serif;
+}
+
+.frame {
+  padding: 18px 0 10px;
+  text-align: center;
+}
+
+#stage {
+  width: min(1280px, 98vw);
+  height: auto;
+  display: block;
+  background: #101736;
+  border: 2px solid #c9a24d;
+  border-radius: 6px;
+  box-shadow: 0 0 44px rgba(255, 166, 66, 0.16), 0 18px 50px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+}
+
+.caption {
+  color: rgba(246, 231, 200, 0.55);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  margin: 12px 0 4px;
+}
